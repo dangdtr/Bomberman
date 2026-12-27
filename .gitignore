@@ -1,5 +1,5 @@
-/target
-/bin
-/.idea
+/target/
+/.idea/
 *.iml
-pom.xml
+.vscode/
+.DS_Store
